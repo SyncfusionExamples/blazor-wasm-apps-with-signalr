@@ -38,4 +38,4 @@ dotnet build
 
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/connecting-to-backends/signalr
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/data-grid/connecting-to-backends/signalr
